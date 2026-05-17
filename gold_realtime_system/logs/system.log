@@ -1,0 +1,388 @@
+[2026-05-08 23:38:58] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-08 23:40:52] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:04:25] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:05:20] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 00:05:21] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:05:43] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:05:45] [INFO] [src.models.xgboost_model] XGBoost 训练完成: n=479, features=188
+[2026-05-09 00:08:55] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:08:56] [INFO] [src.models.xgboost_model] XGBoost 训练完成: n=479, features=188
+[2026-05-09 00:10:03] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:10:05] [INFO] [src.models.xgboost_model] XGBoost 训练完成: n=5370, features=188
+[2026-05-09 00:11:51] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:11:51] [INFO] [src.models.xgboost_model] XGBoost 训练完成 (目标=log return): n=5370, features=126
+[2026-05-09 00:12:41] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:12:43] [INFO] [src.models.lstm_model] LSTM epoch=5 train=0.030080 val=0.979931
+[2026-05-09 00:14:16] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:14:19] [INFO] [src.models.lstm_model] LSTM epoch=5 train=0.073147 val=1.890749
+[2026-05-09 00:17:02] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:17:07] [INFO] [src.models.lstm_model] LSTM epoch=5 train=0.930557 val=1.501312
+[2026-05-09 00:17:11] [INFO] [src.models.lstm_model] LSTM epoch=10 train=0.929920 val=1.502074
+[2026-05-09 00:17:19] [INFO] [src.models.lstm_model] LSTM epoch=15 train=0.927884 val=1.497004
+[2026-05-09 00:18:43] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 00:21:37] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:24:29] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:27:22] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:29:50] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:32:11] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:34:57] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 3) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:37:51] [INFO] [src.models.arima_model] ARIMA order=(5, 1, 3) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 00:37:55] [INFO] [src.models.xgboost_model] XGBoost 训练完成 (目标=log return): n=5310, features=126
+[2026-05-09 00:38:09] [INFO] [src.models.lstm_model] LSTM epoch=5 train=1.055003 val=0.708080
+[2026-05-09 00:38:20] [INFO] [src.models.lstm_model] LSTM epoch=10 train=1.054863 val=0.708381
+[2026-05-09 00:38:30] [INFO] [src.models.lstm_model] LSTM epoch=15 train=1.054522 val=0.708602
+[2026-05-09 00:38:41] [INFO] [src.models.lstm_model] LSTM epoch=20 train=1.054942 val=0.707840
+[2026-05-09 00:38:51] [INFO] [src.models.lstm_model] LSTM epoch=25 train=1.052130 val=0.708849
+[2026-05-09 00:39:02] [INFO] [src.models.lstm_model] LSTM epoch=30 train=1.057323 val=0.713090
+[2026-05-09 00:39:35] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 00:50:01] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:55:54] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:57:12] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:57:31] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 00:58:54] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:01:11] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:03:10] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:03:58] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 01:07:14] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:10:08] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:10:09] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:10:26] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:10:29] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: DX-Y.NYB
+[2026-05-09 01:10:30] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: CL=F
+[2026-05-09 01:10:31] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^TNX
+[2026-05-09 01:10:33] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^VIX
+[2026-05-09 01:10:46] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 01:10:50] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:14:07] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:15:02] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:15:33] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:15:35] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: DX-Y.NYB
+[2026-05-09 01:15:35] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 01:15:37] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: CL=F
+[2026-05-09 01:15:38] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^TNX
+[2026-05-09 01:15:40] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^VIX
+[2026-05-09 01:19:20] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:24:07] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:25:35] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:25:52] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00
+[2026-05-09 01:27:50] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 3) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:29:41] [INFO] [src.models.arima_model] ARIMA order=(0, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:31:08] [INFO] [src.models.arima_model] ARIMA order=(5, 1, 3) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 01:31:13] [INFO] [src.models.xgboost_model] XGBoost 训练完成 (目标=log return): n=5310, features=126
+[2026-05-09 01:35:19] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00, 含 DXY/Oil=False
+[2026-05-09 01:35:21] [WARNING] [src.data_collection.web_scraper] yfinance GC=F 返回空
+[2026-05-09 01:35:22] [WARNING] [src.data_collection.web_scraper] Stooq 拉取 xauusd 失败: Error tokenizing data. C error: Expected 1 fields in line 6, saw 2
+
+[2026-05-09 01:35:22] [ERROR] [src.data_collection.web_scraper] GOLD 双源均失败
+[2026-05-09 01:35:23] [WARNING] [src.data_collection.web_scraper] yfinance DX-Y.NYB 返回空
+[2026-05-09 01:35:24] [WARNING] [src.data_collection.web_scraper] Stooq 拉取 usdx 失败: Error tokenizing data. C error: Expected 1 fields in line 6, saw 2
+
+[2026-05-09 01:35:24] [ERROR] [src.data_collection.web_scraper] DXY 双源均失败
+[2026-05-09 01:35:25] [WARNING] [src.data_collection.web_scraper] yfinance CL=F 返回空
+[2026-05-09 01:35:26] [WARNING] [src.data_collection.web_scraper] Stooq cl.f 无数据 (status=200 len=0)
+[2026-05-09 01:35:26] [ERROR] [src.data_collection.web_scraper] OIL 双源均失败
+[2026-05-09 01:37:09] [INFO] [src.data_collection.web_scraper] [retry 1] GC=F 失败: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.'); 8.0s 后重试
+[2026-05-09 01:37:17] [INFO] [src.data_collection.web_scraper] [retry 2] GC=F 失败: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.'); 12.0s 后重试
+[2026-05-09 01:37:30] [INFO] [src.data_collection.web_scraper] [retry 3] GC=F 失败: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.'); 18.0s 后重试
+[2026-05-09 01:37:49] [INFO] [src.data_collection.web_scraper] [retry 4] GC=F 失败: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.'); 27.0s 后重试
+[2026-05-09 01:38:16] [INFO] [src.data_collection.web_scraper] [retry 5] GC=F 失败: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.'); 40.5s 后重试
+[2026-05-09 01:38:57] [WARNING] [src.data_collection.web_scraper] yfinance GC=F 最终失败: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+[2026-05-09 10:55:15] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00, 含 DXY/Oil=False
+[2026-05-09 10:56:29] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00, 含 DXY/Oil=False
+[2026-05-09 10:56:30] [INFO] [src.data_collection.web_scraper] Sina[XAU] 黄金抓取 232 行 (2025-06-09 ~ 2026-05-01)
+[2026-05-09 10:56:33] [INFO] [src.data_collection.web_scraper] [retry 1/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 4.0s 后重试
+[2026-05-09 10:56:37] [INFO] [src.data_collection.web_scraper] [retry 2/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 6.0s 后重试
+[2026-05-09 10:56:43] [INFO] [src.data_collection.web_scraper] [retry 3/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 9.0s 后重试
+[2026-05-09 10:56:52] [INFO] [src.data_collection.web_scraper] [retry 4/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 13.5s 后重试
+[2026-05-09 10:57:06] [WARNING] [src.data_collection.web_scraper] HTTP 最终失败: https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= -> ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote 
+[2026-05-09 10:57:26] [INFO] [src.data_collection.web_scraper] [retry 1/3] https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-06-07&coed 失败: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po; 5.0s 后重试
+[2026-05-09 10:57:51] [INFO] [src.data_collection.web_scraper] [retry 2/3] https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-06-07&coed 失败: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po; 7.5s 后重试
+[2026-05-09 10:58:19] [INFO] [src.data_collection.web_scraper] [retry 3/3] https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-06-07&coed 失败: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po; 11.2s 后重试
+[2026-05-09 10:58:30] [WARNING] [src.data_collection.web_scraper] HTTP 最终失败: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-06-07&coed -> ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po
+[2026-05-09 10:58:30] [ERROR] [src.data_collection.web_scraper] DXY 所有源均失败
+[2026-05-09 10:58:33] [INFO] [src.data_collection.web_scraper] Sina CL 原油抓取 232 行
+[2026-05-09 10:58:34] [INFO] [src.data_collection.web_scraper] Sina[XAU] 黄金抓取 4948 行 (2006-05-09 ~ 2025-06-06)
+[2026-05-09 10:58:37] [INFO] [src.data_collection.web_scraper] [retry 1/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 4.0s 后重试
+[2026-05-09 10:58:41] [INFO] [src.data_collection.web_scraper] [retry 2/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 6.0s 后重试
+[2026-05-09 10:58:47] [INFO] [src.data_collection.web_scraper] [retry 3/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 9.0s 后重试
+[2026-05-09 10:58:56] [INFO] [src.data_collection.web_scraper] [retry 4/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 13.5s 后重试
+[2026-05-09 10:59:10] [WARNING] [src.data_collection.web_scraper] HTTP 最终失败: https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=100.UDI&klt=101&fqt= -> ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote 
+[2026-05-09 10:59:30] [INFO] [src.data_collection.web_scraper] [retry 1/3] https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2004-01-01&coed 失败: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po; 5.0s 后重试
+[2026-05-09 10:59:55] [INFO] [src.data_collection.web_scraper] [retry 2/3] https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2004-01-01&coed 失败: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po; 7.5s 后重试
+[2026-05-09 11:00:22] [INFO] [src.data_collection.web_scraper] [retry 3/3] https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2004-01-01&coed 失败: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po; 11.2s 后重试
+[2026-05-09 11:00:34] [WARNING] [src.data_collection.web_scraper] HTTP 最终失败: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2004-01-01&coed -> ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='fred.stlouisfed.org', po
+[2026-05-09 11:00:34] [ERROR] [src.data_collection.web_scraper] DXY 所有源均失败
+[2026-05-09 11:00:37] [INFO] [src.data_collection.web_scraper] Sina CL 原油抓取 5548 行
+[2026-05-09 11:00:37] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5623 行)
+[2026-05-09 11:36:40] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5391 行, 日期 2004-06-11 00:00:00 ~ 2025-06-06 00:00:00, 含 oil=False
+[2026-05-09 11:36:40] [INFO] [src.data_collection.web_scraper] Sina[XAU] 黄金抓取 237 行 (2025-06-09 ~ 2026-05-08)
+[2026-05-09 11:36:44] [INFO] [src.data_collection.web_scraper] Sina CL 原油抓取 237 行 (2025-06-09 ~ 2026-05-08)
+[2026-05-09 11:36:44] [INFO] [src.data_collection.web_scraper] Sina CL 原油抓取 5548 行 (2004-01-05 ~ 2025-06-06)
+[2026-05-09 11:36:44] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5628 行) 列=['date', 'open', 'high', 'low', 'close', 'volume', 'oil']
+[2026-05-09 11:38:07] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 11:38:07] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 11:38:48] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 11:38:48] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 11:38:48] [INFO] [src.models.xgboost_model] XGBoost 训练完成 (目标=log return): n=5607, features=148
+[2026-05-09 11:42:07] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 11:42:07] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 11:42:32] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 11:42:32] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 11:43:04] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 11:43:04] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 11:43:06] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: DX-Y.NYB
+[2026-05-09 11:43:07] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: CL=F
+[2026-05-09 11:43:08] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^TNX
+[2026-05-09 11:43:10] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^VIX
+[2026-05-09 12:10:47] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:10:47] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:11:22] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:11:22] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:11:50] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:11:50] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:12:26] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:12:26] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:15:26] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:15:26] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:16:49] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:16:49] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:16:55] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:17:00] [ERROR] [src.data_collection.web_scraper] 黄金所有源均失败
+[2026-05-09 12:17:05] [INFO] [src.data_collection.web_scraper] [retry 1/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 4.0s 后重试
+[2026-05-09 12:17:09] [INFO] [src.data_collection.web_scraper] [retry 2/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 6.0s 后重试
+[2026-05-09 12:17:15] [INFO] [src.data_collection.web_scraper] [retry 3/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 9.0s 后重试
+[2026-05-09 12:17:25] [INFO] [src.data_collection.web_scraper] [retry 4/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 13.5s 后重试
+[2026-05-09 12:17:38] [WARNING] [src.data_collection.web_scraper] HTTP 最终失败: https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq -> ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote 
+[2026-05-09 12:17:38] [ERROR] [src.data_collection.web_scraper] 原油所有源均失败
+[2026-05-09 12:17:38] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5628 行) 列=['date', 'open', 'high', 'low', 'close', 'volume', 'oil']
+[2026-05-09 12:33:23] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:33:23] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:35:00] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 12:37:20] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 12:39:43] [INFO] [src.models.arima_model] ARIMA order=(5, 1, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 12:42:04] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 12:45:01] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 4) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 12:47:55] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 12:50:46] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 12:53:40] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 12:53:46] [INFO] [src.models.xgboost_model] XGBoost 训练完成 (目标=log return): n=5547, features=148
+[2026-05-09 12:53:59] [INFO] [src.models.lstm_model] LSTM epoch=5 train=1.004288 val=1.004053
+[2026-05-09 12:54:08] [INFO] [src.models.lstm_model] LSTM epoch=10 train=1.004283 val=0.996466
+[2026-05-09 12:54:18] [INFO] [src.models.lstm_model] LSTM epoch=15 train=1.004699 val=1.004216
+[2026-05-09 12:54:27] [INFO] [src.models.lstm_model] LSTM epoch=20 train=1.004394 val=1.000409
+[2026-05-09 12:54:37] [INFO] [src.models.lstm_model] LSTM epoch=25 train=1.004130 val=0.996306
+[2026-05-09 12:54:46] [INFO] [src.models.lstm_model] LSTM epoch=30 train=0.997826 val=0.997124
+[2026-05-09 12:55:48] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:55:49] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:56:37] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:56:37] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:56:47] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 12:57:03] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:57:03] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:57:25] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:57:25] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:59:05] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 12:59:05] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 12:59:08] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: DX-Y.NYB
+[2026-05-09 12:59:10] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: CL=F
+[2026-05-09 12:59:11] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^TNX
+[2026-05-09 12:59:13] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: ^VIX
+[2026-05-09 13:04:47] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 13:05:51] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 13:05:52] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 13:08:53] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 13:09:40] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 13:12:28] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 13:16:15] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 13:17:11] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 13:24:18] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 13:24:18] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 13:25:09] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 13:25:09] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 13:36:40] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 13:36:40] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 13:37:29] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 13:37:34] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 13:37:34] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 13:51:01] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-09 14:30:48] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 14:30:48] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 14:32:01] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 14:32:01] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 15:18:11] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 15:18:11] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 15:21:23] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 15:21:23] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 15:51:07] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 15:51:07] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 15:51:14] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 15:52:02] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 15:52:02] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 15:52:21] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 15:52:21] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 15:57:26] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 15:57:26] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 16:43:57] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 16:43:57] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 16:44:58] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 16:44:58] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 16:48:40] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-09 16:48:41] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 16:48:41] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 17:08:22] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 17:08:22] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 17:10:42] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 17:10:42] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 17:15:11] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 17:15:11] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-09 17:22:13] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-09 17:22:13] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-10 15:11:16] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-10 15:11:16] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-10 15:11:27] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-10 15:11:27] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-10 15:11:35] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-10 15:11:35] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-10 15:11:56] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-10 15:11:57] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-10 15:11:57] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-10 15:11:59] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-10 15:11:59] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-10 15:12:25] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-10 15:12:25] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-11 01:40:38] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-11 01:40:38] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-11 01:41:02] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-11 01:41:02] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-11 01:41:07] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-11 01:41:16] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-11 01:41:16] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-11 01:42:58] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-11 01:42:58] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-11 01:48:05] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-11 01:48:05] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-11 01:48:24] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-11 01:48:24] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-11 01:51:07] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-14 17:37:10] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-14 17:37:10] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-14 17:37:32] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-14 17:37:32] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-14 19:25:32] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-14 19:26:33] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-14 19:26:33] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-14 19:55:18] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-14 19:55:18] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-14 19:55:18] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 15
+[2026-05-14 20:15:01] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5628 行, 日期 2004-06-11 00:00:00 ~ 2026-05-08 00:00:00, 含 oil=True
+[2026-05-14 20:15:04] [INFO] [src.data_collection.web_scraper] 用 Sina GC 补 XAU 缺失成交量: 4/4 行
+[2026-05-14 20:15:04] [WARNING] [src.data_collection.web_scraper] Sina XAU+GC 合并后成交量仍全 0，可能两源都未返回 volume
+[2026-05-14 20:15:04] [INFO] [src.data_collection.web_scraper] Sina XAU 黄金抓取 4 行 (2026-05-11 ~ 2026-05-14)
+[2026-05-14 20:15:07] [INFO] [src.data_collection.web_scraper] Sina CL 原油抓取 4 行 (2026-05-11 ~ 2026-05-14)
+[2026-05-14 20:15:07] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5632 行) 列=['date', 'open', 'high', 'low', 'close', 'volume', 'oil']
+[2026-05-14 20:16:58] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-14 21:10:27] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-14 21:10:30] [INFO] [src.data_collection.web_scraper] 用 SHFE AU0 补黄金成交量: 241/241 行替换
+[2026-05-14 21:10:30] [INFO] [src.data_collection.web_scraper] 黄金抓取完成 241 行 (2025-06-09 ~ 2026-05-14)
+[2026-05-14 21:10:34] [INFO] [src.data_collection.web_scraper] Sina CL 原油抓取 241 行 (2025-06-09 ~ 2026-05-14)
+[2026-05-14 21:10:34] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5632 行) 列=['date', 'open', 'high', 'low', 'close', 'volume', 'oil']
+[2026-05-14 21:14:15] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-14 21:14:15] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-14 21:14:15] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-14 21:17:27] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-14 21:17:27] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-14 21:17:48] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-14 21:20:31] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-14 21:23:20] [INFO] [src.models.arima_model] ARIMA order=(5, 1, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-14 21:26:08] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-14 21:29:39] [INFO] [src.models.arima_model] ARIMA order=(3, 2, 4) seasonal_order=(0, 0, 0, 0)
+[2026-05-14 21:33:07] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-14 21:36:31] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-14 21:39:59] [INFO] [src.models.arima_model] ARIMA order=(2, 2, 5) seasonal_order=(0, 0, 0, 0)
+[2026-05-14 21:40:06] [INFO] [src.models.xgboost_model] XGBoost 训练完成 (目标=log return): n=5547, features=148
+[2026-05-14 21:40:21] [INFO] [src.models.lstm_model] LSTM epoch=5 train=1.005168 val=0.996226
+[2026-05-14 21:40:31] [INFO] [src.models.lstm_model] LSTM epoch=10 train=1.004327 val=1.000576
+[2026-05-14 21:40:42] [INFO] [src.models.lstm_model] LSTM epoch=15 train=1.004462 val=1.000217
+[2026-05-14 21:40:53] [INFO] [src.models.lstm_model] LSTM epoch=20 train=1.004180 val=0.998609
+[2026-05-14 21:41:04] [INFO] [src.models.lstm_model] LSTM epoch=25 train=1.005817 val=1.001275
+[2026-05-14 21:41:15] [INFO] [src.models.lstm_model] LSTM epoch=30 train=1.005453 val=0.998651
+[2026-05-15 00:20:06] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-15 00:20:07] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-15 00:22:21] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-15 00:22:21] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-15 00:33:54] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-15 00:33:54] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-15 01:00:55] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-15 01:00:55] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:25:56] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:25:56] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:26:13] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:26:13] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:26:18] [INFO] [src.models.arima_model] pmdarima 不可用，将使用 statsmodels grid search
+[2026-05-17 17:26:26] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:26:26] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:26:32] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:26:32] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:27:58] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:27:58] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:28:34] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:28:34] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:29:05] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:29:06] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:29:06] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:29:06] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:29:32] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:29:32] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:29:33] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:29:33] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:31:35] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:31:35] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:32:15] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5632 行, 日期 2004-06-11 00:00:00 ~ 2026-05-14 00:00:00, 含 oil=True
+[2026-05-17 17:32:19] [INFO] [src.data_collection.web_scraper] 用 SHFE AU0 补黄金成交量: 1/1 行替换
+[2026-05-17 17:32:19] [INFO] [src.data_collection.web_scraper] 黄金抓取完成 1 行 (2026-05-15 ~ 2026-05-15)
+[2026-05-17 17:32:22] [INFO] [src.data_collection.web_scraper] Sina CL 原油抓取 1 行 (2026-05-15 ~ 2026-05-15)
+[2026-05-17 17:32:22] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5633 行) 列=['date', 'open', 'high', 'low', 'close', 'volume', 'oil']
+[2026-05-17 17:32:27] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:32:27] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:32:53] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:32:53] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:33:06] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:33:09] [ERROR] [src.data_collection.web_scraper] 黄金 OHLC 所有源均失败
+[2026-05-17 17:33:14] [INFO] [src.data_collection.web_scraper] [retry 1/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 4.0s 后重试
+[2026-05-17 17:33:19] [INFO] [src.data_collection.web_scraper] [retry 2/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 6.0s 后重试
+[2026-05-17 17:33:25] [INFO] [src.data_collection.web_scraper] [retry 3/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 9.0s 后重试
+[2026-05-17 17:33:34] [INFO] [src.data_collection.web_scraper] [retry 4/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 13.5s 后重试
+[2026-05-17 17:33:47] [WARNING] [src.data_collection.web_scraper] HTTP 最终失败: https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq -> ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote 
+[2026-05-17 17:33:47] [ERROR] [src.data_collection.web_scraper] 原油所有源均失败
+[2026-05-17 17:33:47] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5633 行) 列=['date', 'open', 'high', 'low', 'close', 'volume', 'oil']
+[2026-05-17 17:34:52] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:34:55] [ERROR] [src.data_collection.web_scraper] 黄金 OHLC 所有源均失败
+[2026-05-17 17:35:00] [INFO] [src.data_collection.web_scraper] [retry 1/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 4.0s 后重试
+[2026-05-17 17:35:04] [INFO] [src.data_collection.web_scraper] [retry 2/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 6.0s 后重试
+[2026-05-17 17:35:11] [INFO] [src.data_collection.web_scraper] [retry 3/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 9.0s 后重试
+[2026-05-17 17:35:20] [INFO] [src.data_collection.web_scraper] [retry 4/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 13.5s 后重试
+[2026-05-17 17:35:33] [WARNING] [src.data_collection.web_scraper] HTTP 最终失败: https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq -> ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote 
+[2026-05-17 17:35:33] [ERROR] [src.data_collection.web_scraper] 原油所有源均失败
+[2026-05-17 17:35:33] [INFO] [src.data_collection.web_scraper] 写出 CSV: E:\vsWork\gold_realtime_system\data\raw\XAU_1d_data.csv (5633 行) 列=['date', 'open', 'high', 'low', 'close', 'volume', 'oil']
+[2026-05-17 17:39:04] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:39:07] [ERROR] [src.data_collection.web_scraper] 黄金 OHLC 所有源均失败
+[2026-05-17 17:39:13] [INFO] [src.data_collection.web_scraper] [retry 1/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 4.0s 后重试
+[2026-05-17 17:39:17] [INFO] [src.data_collection.web_scraper] [retry 2/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 6.0s 后重试
+[2026-05-17 17:39:23] [INFO] [src.data_collection.web_scraper] [retry 3/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 9.0s 后重试
+[2026-05-17 17:39:32] [INFO] [src.data_collection.web_scraper] [retry 4/4] https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=102.CL00Y&klt=101&fq 失败: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote ; 13.5s 后重试
+[2026-05-17 17:41:01] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:41:01] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:43:32] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:43:32] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:44:02] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:44:02] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:44:50] [WARNING] [src.data_collection.yfinance_collector] yfinance 返回空: GC=F
+[2026-05-17 17:44:50] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:47:05] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:47:05] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-17 17:47:33] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-17 17:47:33] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-18 02:02:15] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-18 02:02:15] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16
+[2026-05-18 02:02:26] [INFO] [src.data_collection.csv_loader] 加载 XAU CSV 完成: 5633 行, 日期 2004-06-11 00:00:00 ~ 2026-05-15 00:00:00, 含 oil=True
+[2026-05-18 02:02:26] [INFO] [src.data_processing.cleaner] 缩尾异常值总计: 16

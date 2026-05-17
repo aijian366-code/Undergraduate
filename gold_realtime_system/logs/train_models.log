@@ -1,0 +1,66 @@
+[2026-05-09 00:18:45] [INFO] [__main__] === 模型训练开始 ===
+[2026-05-09 00:18:45] [INFO] [__main__] 加载预处理数据: E:\vsWork\gold_realtime_system\data\processed\xau_processed.csv (5391 行)
+[2026-05-09 00:18:45] [INFO] [__main__] --- 训练 ARIMA ---
+[2026-05-09 00:37:55] [INFO] [__main__] ARIMA 指标: {'MAE': 62.54995676085207, 'RMSE': 81.83146955567352, 'MAPE(%)': 1.9294204887091548, 'DirAcc': 0.05084745762711865}
+[2026-05-09 00:37:55] [INFO] [__main__] ARIMA 保存: E:\vsWork\gold_realtime_system\models_saved\arima.pkl
+[2026-05-09 00:37:55] [INFO] [__main__] --- 训练 XGBoost ---
+[2026-05-09 00:37:58] [INFO] [__main__] XGBoost 指标: {'MAE': 39.975552760622044, 'RMSE': 49.71664220923591, 'MAPE(%)': 1.2301390870042819, 'DirAcc': 0.3559322033898305}
+[2026-05-09 00:37:58] [INFO] [__main__] XGBoost 保存: E:\vsWork\gold_realtime_system\models_saved\xgboost.pkl
+[2026-05-09 00:37:58] [INFO] [__main__] --- 训练 LSTM ---
+[2026-05-09 00:39:02] [INFO] [__main__] LSTM 指标: {'MAE': 40.23467662909002, 'RMSE': 50.45505278268842, 'MAPE(%)': 1.2378341574513978, 'DirAcc': 0.3728813559322034}
+[2026-05-09 00:39:02] [INFO] [__main__] LSTM 保存: E:\vsWork\gold_realtime_system\models_saved\lstm.pt
+[2026-05-09 00:39:02] [INFO] [__main__] 评估对比保存: E:\vsWork\gold_realtime_system\models_saved\metrics_compare.csv
+             MAE     RMSE  MAPE(%)  DirAcc
+model                                     
+ARIMA    62.5500  81.8315   1.9294  0.0508
+XGBoost  39.9756  49.7166   1.2301  0.3559
+LSTM     40.2347  50.4551   1.2378  0.3729
+[2026-05-09 00:39:02] [INFO] [__main__] 测试集预测保存: E:\vsWork\gold_realtime_system\models_saved\predictions_test.csv
+[2026-05-09 00:39:02] [INFO] [__main__] === 模型训练完成 ===
+[2026-05-09 01:04:01] [INFO] [__main__] === 模型训练开始 ===
+[2026-05-09 01:04:01] [INFO] [__main__] 加载预处理数据: E:\vsWork\gold_realtime_system\data\processed\xau_processed.csv (5391 行)
+[2026-05-09 01:04:01] [INFO] [__main__] --- 训练 ARIMA ---
+[2026-05-09 01:31:12] [INFO] [__main__] ARIMA 指标: {'MAE': 62.54995676085207, 'RMSE': 81.83146955567352, 'MAPE(%)': 1.9294204887091548, 'DirAcc': 0.05084745762711865}
+[2026-05-09 01:31:12] [INFO] [__main__] ARIMA 保存: E:\vsWork\gold_realtime_system\models_saved\arima.pkl
+[2026-05-09 01:31:12] [INFO] [__main__] --- 训练 XGBoost ---
+[2026-05-09 01:31:16] [INFO] [__main__] XGBoost 指标: {'MAE': 39.975552760622044, 'RMSE': 49.71664220923591, 'MAPE(%)': 1.2301390870042819, 'DirAcc': 0.3559322033898305}
+[2026-05-09 01:31:16] [INFO] [__main__] XGBoost 保存: E:\vsWork\gold_realtime_system\models_saved\xgboost.pkl
+[2026-05-09 01:31:16] [INFO] [__main__] --- 训练 LSTM ---
+[2026-05-09 12:35:03] [INFO] [__main__] === 模型训练开始 ===
+[2026-05-09 12:35:03] [INFO] [__main__] 加载预处理数据: E:\vsWork\gold_realtime_system\data\processed\xau_processed.csv (5628 行)
+[2026-05-09 12:35:03] [INFO] [__main__] --- 训练 ARIMA ---
+[2026-05-09 12:53:45] [INFO] [__main__] ARIMA 指标: {'MAE': 169.12138857053304, 'RMSE': 245.97343588810992, 'MAPE(%)': 3.6105762017677274, 'DirAcc': 0.06779661016949153}
+[2026-05-09 12:53:45] [INFO] [__main__] ARIMA 保存: E:\vsWork\gold_realtime_system\models_saved\arima.pkl
+[2026-05-09 12:53:45] [INFO] [__main__] --- 训练 XGBoost ---
+[2026-05-09 12:53:49] [INFO] [__main__] XGBoost 指标: {'MAE': 60.485398357977765, 'RMSE': 76.24285688551913, 'MAPE(%)': 1.265272348637137, 'DirAcc': 0.4576271186440678}
+[2026-05-09 12:53:49] [INFO] [__main__] XGBoost 保存: E:\vsWork\gold_realtime_system\models_saved\xgboost.pkl
+[2026-05-09 12:53:49] [INFO] [__main__] --- 训练 LSTM ---
+[2026-05-09 12:54:46] [INFO] [__main__] LSTM 指标: {'MAE': 60.97056004758342, 'RMSE': 77.82966461744904, 'MAPE(%)': 1.2776873543421143, 'DirAcc': 0.4745762711864407}
+[2026-05-09 12:54:46] [INFO] [__main__] LSTM 保存: E:\vsWork\gold_realtime_system\models_saved\lstm.pt
+[2026-05-09 12:54:46] [INFO] [__main__] 评估对比保存: E:\vsWork\gold_realtime_system\models_saved\metrics_compare.csv
+              MAE      RMSE  MAPE(%)  DirAcc
+model                                       
+ARIMA    169.1214  245.9734   3.6106  0.0678
+XGBoost   60.4854   76.2429   1.2653  0.4576
+LSTM      60.9706   77.8297   1.2777  0.4746
+[2026-05-09 12:54:46] [INFO] [__main__] 测试集预测保存: E:\vsWork\gold_realtime_system\models_saved\predictions_test.csv
+[2026-05-09 12:54:46] [INFO] [__main__] === 模型训练完成 ===
+[2026-05-14 21:17:50] [INFO] [__main__] === 模型训练开始 ===
+[2026-05-14 21:17:50] [INFO] [__main__] 加载预处理数据: E:\vsWork\gold_realtime_system\data\processed\xau_processed.csv (5628 行)
+[2026-05-14 21:17:50] [INFO] [__main__] --- 训练 ARIMA ---
+[2026-05-14 21:40:05] [INFO] [__main__] ARIMA 指标: {'MAE': 169.12138857053304, 'RMSE': 245.97343588810992, 'MAPE(%)': 3.6105762017677274, 'DirAcc': 0.06779661016949153}
+[2026-05-14 21:40:05] [INFO] [__main__] ARIMA 保存: E:\vsWork\gold_realtime_system\models_saved\arima.pkl
+[2026-05-14 21:40:05] [INFO] [__main__] --- 训练 XGBoost ---
+[2026-05-14 21:40:09] [INFO] [__main__] XGBoost 指标: {'MAE': 60.485398357977765, 'RMSE': 76.24285688551913, 'MAPE(%)': 1.265272348637137, 'DirAcc': 0.4576271186440678}
+[2026-05-14 21:40:09] [INFO] [__main__] XGBoost 保存: E:\vsWork\gold_realtime_system\models_saved\xgboost.pkl
+[2026-05-14 21:40:09] [INFO] [__main__] --- 训练 LSTM ---
+[2026-05-14 21:41:15] [INFO] [__main__] LSTM 指标: {'MAE': 60.68974846900137, 'RMSE': 76.65313517285281, 'MAPE(%)': 1.271097298273716, 'DirAcc': 0.4745762711864407}
+[2026-05-14 21:41:15] [INFO] [__main__] LSTM 保存: E:\vsWork\gold_realtime_system\models_saved\lstm.pt
+[2026-05-14 21:41:15] [INFO] [__main__] 评估对比保存: E:\vsWork\gold_realtime_system\models_saved\metrics_compare.csv
+              MAE      RMSE  MAPE(%)  DirAcc
+model                                       
+ARIMA    169.1214  245.9734   3.6106  0.0678
+XGBoost   60.4854   76.2429   1.2653  0.4576
+LSTM      60.6897   76.6531   1.2711  0.4746
+[2026-05-14 21:41:15] [INFO] [__main__] 测试集预测保存: E:\vsWork\gold_realtime_system\models_saved\predictions_test.csv
+[2026-05-14 21:41:15] [INFO] [__main__] === 模型训练完成 ===
